@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cloud IAM review"
+  short_description: "Reduce cloud permissions to what is needed"
+  default_prompt: "Use $cloud-iam-review to review these IAM policies and propose least privilege."

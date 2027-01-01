@@ -1,0 +1,4 @@
+interface:
+  display_name: "Terraform review"
+  short_description: "Review Terraform code and plans before apply"
+  default_prompt: "Use $terraform-review to review this Terraform plan before I apply it."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secrets and leaks"
+  short_description: "Find leaked secrets and run their rotation"
+  default_prompt: "Use $secrets-leaks to check whether this repository leaks any secret."

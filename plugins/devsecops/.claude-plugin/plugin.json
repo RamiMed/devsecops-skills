@@ -1,0 +1,26 @@
+{
+  "name": "devsecops",
+  "version": "1.1.0",
+  "description": "DevOps and security skills: containers, CI/CD, Kubernetes, Terraform, deployments, SLOs, incidents, secrets, vulnerabilities, code review, threat modeling, IAM and full audits",
+  "author": {
+    "name": "devsecops-skills"
+  },
+  "license": "MIT",
+  "keywords": [
+    "devops",
+    "security",
+    "devsecops",
+    "kubernetes",
+    "terraform",
+    "cicd"
+  ],
+  "mcpServers": {
+    "devsecops": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.py",
+        "--tools-only"
+      ]
+    }
+  }
+}

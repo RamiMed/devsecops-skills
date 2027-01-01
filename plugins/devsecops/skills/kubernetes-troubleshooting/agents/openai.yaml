@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kubernetes troubleshooting"
+  short_description: "Diagnose broken pods, services and rollouts"
+  default_prompt: "Use $kubernetes-troubleshooting to find out why my pods keep restarting."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CI/CD pipelines"
+  short_description: "Build and secure GitHub Actions and GitLab CI"
+  default_prompt: "Use $cicd-pipelines to audit the workflows of this repository and fix the risky ones."

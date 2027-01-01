@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secure code review"
+  short_description: "Find exploitable flaws in application code"
+  default_prompt: "Use $secure-code-review to review the authentication code for exploitable flaws."

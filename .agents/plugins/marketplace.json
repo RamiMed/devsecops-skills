@@ -1,0 +1,12 @@
+{
+  "name": "devsecops-skills",
+  "interface": { "displayName": "DevSecOps Skills" },
+  "plugins": [
+    {
+      "name": "devsecops",
+      "source": { "source": "local", "path": "./plugins/devsecops" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

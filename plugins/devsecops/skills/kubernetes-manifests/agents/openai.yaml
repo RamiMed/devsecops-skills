@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kubernetes manifests"
+  short_description: "Write and harden Kubernetes YAML and Helm"
+  default_prompt: "Use $kubernetes-manifests to review the manifests of this project for security and reliability."

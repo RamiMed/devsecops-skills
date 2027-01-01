@@ -1,0 +1,4 @@
+interface:
+  display_name: "Container hardening"
+  short_description: "Write, harden and slim down Docker images"
+  default_prompt: "Use $container-hardening to audit the Dockerfile of this project and fix what matters."

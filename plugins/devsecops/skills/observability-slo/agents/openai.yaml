@@ -1,0 +1,4 @@
+interface:
+  display_name: "Observability and SLOs"
+  short_description: "Define SLOs, alerts, metrics and dashboards"
+  default_prompt: "Use $observability-slo to define an SLO and burn-rate alerts for this service."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident response"
+  short_description: "Handle outages, security incidents, postmortems"
+  default_prompt: "Use $incident-response to help me handle this production incident."

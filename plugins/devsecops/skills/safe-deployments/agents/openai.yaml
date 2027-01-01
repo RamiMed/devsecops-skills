@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe deployments"
+  short_description: "Plan rollouts, rollbacks and DB migrations"
+  default_prompt: "Use $safe-deployments to prepare the production rollout plan for this change."

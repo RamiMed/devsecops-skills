@@ -1,0 +1,13 @@
+{
+  "name": "devsecops-skills",
+  "description": "DevOps and security skills for Claude Code and Codex",
+  "owner": { "name": "devsecops-skills" },
+  "plugins": [
+    {
+      "name": "devsecops",
+      "source": "./plugins/devsecops",
+      "description": "14 DevOps and security skills: containers, CI/CD, Kubernetes, Terraform, incidents, secrets, vulnerabilities, code review, IAM",
+      "category": "development"
+    }
+  ]
+}

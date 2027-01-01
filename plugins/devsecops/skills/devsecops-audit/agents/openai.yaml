@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevSecOps audit"
+  short_description: "Full repository audit with an action plan"
+  default_prompt: "Use $devsecops-audit to audit this repository and give me a prioritised action plan."
