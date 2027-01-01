@@ -23,7 +23,7 @@ fail() { echo "error: $*" >&2; exit 2; }
 while (($#)); do
   case "$1" in
     --target | --project | --only)
-      (($# > 1)) && [[ -n $2 ]] || fail "$1 needs a value"
+      if (($# < 2)) || [[ -z $2 ]]; then fail "$1 needs a value"; fi
       case "$1" in --target) target=$2 ;; --project) project=$2 ;; --only) only=$2 ;; esac
       shift
       ;;
